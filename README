@@ -1,0 +1,156 @@
+# RISC-V Assembly Programming Assignments
+
+A collection of **RISC-V Assembly** programs developed as part of the **Computer Organization and Assembly Language (SE-204T)** course. These programs were written for the **QEMU Linux User Mode** environment and demonstrate fundamental concepts of low-level programming, system calls, memory management, string processing, loops, arrays, and algorithm implementation in assembly language.
+
+## Features
+
+This repository contains solutions to the following problems:
+
+### Problem 1 – Basic Arithmetic
+- Read two integers from the user
+- Convert strings to integers (`atoi`)
+- Perform:
+  - Addition
+  - Subtraction
+  - Multiplication
+  - Integer Division
+- Convert integers back to strings (`itoa`) for output
+
+### Problem 2 – Digit Square Table
+- Validate user input (0–9)
+- Generate squares from `0` to `N`
+- Loop implementation in RISC-V
+
+### Problem 3 – Palindrome Checker
+- Read a string
+- Two-pointer string traversal
+- Case-sensitive palindrome detection
+
+### Problem 4 – Bubble Sort
+- Read an array of integers
+- Store values in memory
+- Sort using the Bubble Sort algorithm
+- Display the sorted array
+
+### Problem 5 – Matrix Multiplication
+- Multiply two predefined 3×3 matrices
+- Triple nested loops
+- Row-major array indexing
+- Display resulting matrix
+
+### Problem 6 – Character Frequency Counter
+- Read a string
+- Count occurrences of lowercase letters (`a-z`)
+- Ignore digits, punctuation, and uppercase letters
+- Display frequency table
+
+### Problem 7 – Text Transformations
+Generate two transformed versions of an input string:
+- **Version A**
+  - Toggle character case
+- **Version B**
+  - Replace vowels using cyclic mapping
+    - `a → e`
+    - `e → i`
+    - `i → o`
+    - `o → u`
+    - `u → a`
+  - Preserve uppercase and lowercase letters
+
+---
+
+## Concepts Demonstrated
+
+- RISC-V Assembly Language
+- Linux System Calls (`read`, `write`, `exit`)
+- String Processing
+- ASCII Manipulation
+- Pointer Arithmetic
+- Functions and Calling Convention
+- Arrays and Memory Addressing
+- Nested Loops
+- Bubble Sort
+- Matrix Multiplication
+- Character Frequency Analysis
+- Input Validation
+- Integer/String Conversion (`atoi`, `itoa`)
+
+---
+
+## Project Structure
+
+```
+.
+├── problem1.s
+├── problem2.s
+├── problem3.s
+├── problem4.s
+├── problem5.s
+├── problem6.s
+├── problem7.s
+└── README.md
+```
+
+---
+
+## Requirements
+
+- RISC-V GNU Toolchain
+- QEMU (Linux User Mode)
+
+Install (Ubuntu/WSL):
+
+```bash
+sudo apt update
+sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-user
+```
+
+---
+
+## Assemble
+
+```bash
+riscv64-linux-gnu-as -o program.o program.s
+```
+
+## Link
+
+```bash
+riscv64-linux-gnu-ld -o program program.o
+```
+
+## Run
+
+```bash
+qemu-riscv64 ./program
+```
+
+---
+
+## Learning Outcomes
+
+Through these assignments, I gained practical experience with:
+
+- Low-level programming
+- Register-based computation
+- Manual memory management
+- Linux system calls
+- String manipulation in assembly
+- Implementing algorithms without high-level language features
+- Understanding how software interacts with hardware
+
+---
+
+## Course Information
+
+**Course:** SE-204T — Computer Organization and Assembly Language
+
+**Program:** BS Software Engineering
+
+**Institution:** Information Technology University (ITU), Lahore
+
+---
+
+## License
+
+This repository is intended for educational and portfolio purposes.
